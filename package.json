@@ -1,0 +1,42 @@
+{
+  "name": "ion-canticle-ui",
+  "version": "1.0.0",
+  "description": "Six independent browser-native controls for authored energy and material motion.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "engine",
+    "docs"
+  ],
+  "exports": {
+    ".": "./engine/ion.js",
+    "./counterforce": "./engine/counterforce.js"
+  },
+  "sideEffects": [
+    "./engine/ion.js",
+    "./engine/counterforce.js"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check engine/ion.js && node --check engine/counterforce.js && node --test test/contracts.test.js",
+    "test:browser": "node test/browser.cjs",
+    "verify:pack": "node scripts/verify-pack.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "web-components",
+    "ui",
+    "motion",
+    "energy",
+    "accessible"
+  ],
+  "private": true,
+  "repository": "github:brajesh31-dev/ion-canticle-ui"
+}
