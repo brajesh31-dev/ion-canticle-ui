@@ -24,7 +24,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "check": "node --check engine/ion.js && node --check engine/counterforce.js && node --test test/contracts.test.js",
+    "check": "node --check engine/ion.js && node --check engine/counterforce.js && node --test test/*.test.*",
     "test:browser": "node test/browser.cjs",
     "verify:pack": "node scripts/verify-pack.mjs",
     "build": "node scripts/build.mjs",
