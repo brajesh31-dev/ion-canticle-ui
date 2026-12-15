@@ -1,0 +1,14 @@
+name: Interface proposal
+description: Propose a practical improvement to an existing browser instrument.
+title: "[Proposal]: "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What task is currently difficult or impossible?
+    validations:
+      required: true
+  - type: textarea
+    id: interaction
+    attributes:
+      label: What input, status or reduced-motion considerations are involved?
