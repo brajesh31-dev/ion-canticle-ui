@@ -1,0 +1,17 @@
+name: Instrument or gallery bug
+description: Report a reproducible problem with an instrument or its demo.
+title: "[Bug]: "
+body:
+  - type: input
+    id: route
+    attributes:
+      label: Instrument, page, revision, and browser
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Steps, expected result, actual result
+      description: Report which input you used and whether reduced motion was enabled. Do not include personal or equipment data.
+    validations:
+      required: true
