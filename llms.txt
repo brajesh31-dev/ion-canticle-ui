@@ -1,0 +1,11 @@
+# Ion Canticle UI
+
+Six native instruments using original local SVG/CSS; this is a fictional browser demonstration.
+
+- [Quickstart](QUICKSTART.md)
+- [API](docs/API.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Choreography](docs/CHOREOGRAPHY.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Verification](docs/VERIFICATION.md)
+- [Release boundaries](docs/RELEASE.md)
