@@ -1,0 +1,11 @@
+name: Accessibility feedback
+description: Report a keyboard, focus, reduced-motion or assistive technology barrier.
+title: "[Accessibility]: "
+body:
+  - type: textarea
+    id: action
+    attributes:
+      label: What action was unavailable and what did you expect?
+      description: Include the instrument, browser, input method and reduced-motion option.
+    validations:
+      required: true
